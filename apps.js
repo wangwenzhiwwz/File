@@ -1234,10 +1234,22 @@ const appData = [
         "title": "eSIM",
         "apps": [
             {
+                "name": "eSIM",
+                "description": "让所有手机用上 eSIM",
+                "link": "https://shenqi.uk/",
+                "icon": "./images/eSIM.png"
+            },
+            {
                 "name": "EasyEUICC",
                 "description": "第三方 eSIM 管理器",
                 "link": "https://easyeuicc.org/",
                 "icon": "./images/EasyEUICC.png"
+            },
+            {
+                "name": "eSIM.GG ",
+                "description": "Global eSIM Plans from €0.88/GB",
+                "link": "https://esim.gg/lines/ee/37253167533",
+                "icon": "./images/esim.gg.png"
             },
             {
                 "name": "keepgo",
@@ -1256,12 +1268,6 @@ const appData = [
                 "description": "eSIM 5G 無限數據系列. HK",
                 "link": "https://www.bananatravelsim.com/categories/esim",
                 "icon": "./images/Banana_eSIM.jpeg"
-            },
-            {
-                "name": "eSIM.GG ",
-                "description": "Global eSIM Plans from €0.88/GB",
-                "link": "https://esim.gg/lines/ee/37253167533",
-                "icon": "./images/esim.gg.png"
             },
             {
                 "name": "RedteaGO",
