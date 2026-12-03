@@ -1510,9 +1510,9 @@ const appData = [
                 "icon": "./images/nivideo.jfif"
             },
             {
-                "name": "TypingClub",
-                "description": "Online typing practice and learning platform.",
-                "link": "https://www.edclub.com/sportal/",
+                "name": "Edclub",
+                "description": "Learn. Teach. Create.",
+                "link": "https://www.edclub.com/student/",
                 "icon": "./images/typingclub.jpeg"
             },
             {
