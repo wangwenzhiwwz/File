@@ -532,9 +532,9 @@ const appData = [
                 "icon": "./images/adbhelper.jpg"
             },
             {
-                "name": "野草助手",
+                "name": "小草助手",
                 "description": "一款智能电视应用分享工具",
-                "link": "https://www.yecao.net/",
+                "link": "https://yecao.app/",
                 "icon": "./images/yecao.webp"
             },
             {
