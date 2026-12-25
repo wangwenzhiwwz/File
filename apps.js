@@ -1264,12 +1264,6 @@ const appData = [
                 "icon": "./images/Estk.png"
             },
             {
-                "name": "Superalink",
-                "description": "Super hassle-free & affordable connectivity",
-                "link": "https://www.superalink.com/zh/destination?type=limited-offer",
-                "icon": "./images/superalink.png"
-            },
-            {
                 "name": "eSIMDB",
                 "description": "找到最佳的预付费 eSIM 套餐",
                 "link": "https://esimdb.com/",
