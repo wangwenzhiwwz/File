@@ -1105,7 +1105,7 @@ const appData = [
                 "name": "CloudCone",
                 "description": "KVM-based VPS and dedicated servers",
                 "link": "https://app.cloudcone.com/",
-                "icon": "./images/CloudCone.jpg"
+                "icon": "./images/CloudCone.png"
             },
             {
                 "name": "ColoCrossing",
