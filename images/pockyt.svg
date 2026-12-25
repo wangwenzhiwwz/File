@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
-  <defs>
-    <linearGradient id="shield-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00EE88" />
-      <stop offset="100%" stop-color="#00C2B8" />
-    </linearGradient>
-  </defs>
-  <path fill="url(#shield-gradient)" fill-rule="evenodd" d="M 162 165 H 838 V 706 L 500 835 L 162 706 Z
-       M 295 291 H 705 V 627 L 500 705 L 295 627 Z" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000"><defs><linearGradient id="shield-gradient" x1="0%" x2="100%" y1="0%" y2="100%"><stop offset="0%" stop-color="#0E8"/><stop offset="100%" stop-color="#00C2B8"/></linearGradient></defs><path fill="url(#shield-gradient)" fill-rule="evenodd" d="M 162 165 H 838 V 706 L 500 835 L 162 706 Z M 295 291 H 705 V 627 L 500 705 L 295 627 Z"/></svg>
