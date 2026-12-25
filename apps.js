@@ -442,12 +442,6 @@ const appData = [
                 "icon": "./images/apkpure.png"
             },
             {
-                "name": "酷安",
-                "description": "Engaging tech community platform",
-                "link": "https://www.coolapk.com/",
-                "icon": "./images/CoolAPK.png"
-            },
-            {
                 "name": "MXPlayer",
                 "description": "Powerful video playback app",
                 "link": "https://github.com/wangwenzhiwwz/File/releases/download/ulefone/MXPlayer_v2.13.2.apk",
@@ -508,46 +502,16 @@ const appData = [
                 "icon": "./images/CPDT.webp"
             },
             {
-                "name": "Androbench",
-                "description": "Benchmark tool for Android",
-                "link": "https://apkpure.net/androbench-storage-benchmark/com.andromeda.androbench2/download",
-                "icon": "./images/Androbench.webp"
-            },
-            {
                 "name": "VFX Tracker",
                 "description": "影视拍摄手机屏幕跟踪工具",
                 "link": "https://wangwenzhi.eu.org/VFXTracker/",
                 "icon": "./images/Chromascreen.webp"
             },
             {
-                "name": "Focus Chart",
-                "description": "Display professional focus chart",
-                "link": "https://apkpure.com/focus-chart/com.distantblue.focuschart",
-                "icon": "./images/Focus Chart.webp"
-            },
-            {
-                "name": "Brevent",
-                "description": "App standby without root",
-                "link": "https://play.google.com/store/apps/details?id=me.piebridge.brevent&hl=en",
-                "icon": "./images/Brevent.webp"
-            },
-            {
                 "name": "Scene",
                 "description": "Powerful system management tool",
                 "link": "https://apkpure.net/scene/com.omarea.vtools/download",
                 "icon": "./images/Scene.webp"
-            },
-            {
-                "name": "Shizuku",
-                "description": "Let your app use system APIs directly",
-                "link": "https://github.com/RikkaApps/Shizuku/releases",
-                "icon": "./images/Shizuku.webp"
-            },
-            {
-                "name": "Nrfr",
-                "description": "免 Root 的 SIM 卡国家码修改工具",
-                "link": "https://github.com/Ackites/Nrfr/releases",
-                "icon": "./images/Nrfr.png"
             },
             {
                 "name": "晨钟网络科技",
@@ -562,10 +526,10 @@ const appData = [
                 "icon": "./images/贝利.png"
             },
             {
-                "name": "Estk APP",
-                "description": "Removable eUICC management solution",
-                "link": "https://github.com/wangwenzhiwwz/File/releases/tag/esim",
-                "icon": "./images/Estk.png"
+                "name": "甲壳虫ADB助手",
+                "description": "Android设备的调试与管理",
+                "link": "https://github.com/didjdk/adbhelper",
+                "icon": "./images/adbhelper.jpg"
             },
             {
                 "name": "野草助手",
@@ -574,10 +538,22 @@ const appData = [
                 "icon": "./images/yecao.webp"
             },
             {
-                "name": "甲壳虫ADB助手",
-                "description": "Android设备的调试与管理",
-                "link": "https://github.com/didjdk/adbhelper",
-                "icon": "./images/adbhelper.jpg"
+                "name": "Summer-Tv",
+                "description": "电视盒子的播放器定制版",
+                "link": "https://github.com/10000ge10000/Summer-Tv/releases",
+                "icon": "./images/Summer-TV.png"
+            },
+            {
+                "name": "Maidong KTV",
+                "description": "电视大屏当舞台，手机扫码当点歌台 ",
+                "link": "https://github.com/ktv668899/maidong-ktv/releases/tag/v1.5.10",
+                "icon": "./images/Maidong-KTV.png"
+            },
+            {
+                "name": "CleanYourTV",
+                "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+                "link": "https://github.com/Gathin23/cleanyourtv/releases",
+                "icon": "./images/CleanYourTV.jpeg"
             }
         ],
         "domId": "cat-3"
